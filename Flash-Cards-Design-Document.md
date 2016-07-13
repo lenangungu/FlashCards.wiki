@@ -28,8 +28,6 @@ This app targets students as well as language learners
 #### Experience
 Users will use it anytime they need to study for a certain course whether for tests or exams or again just to test their knowledge of the topic. They will use it any time time and anywhere they want.
 
-[how will your users interact with this app?]
-
 [Back to top ^](#)
 
 ---
@@ -37,21 +35,32 @@ Users will use it anytime they need to study for a certain course whether for te
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]z
+* [list the different screens used in the app]
 
 #### External services
 * [list which APIs or external services will your app use?]
+
 
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
 * View Controllers
-  * [list all view controllers you will need]
+  * login
+  * Folders VC
+  * Flashcard folder VC
+  * New flashcard VC
+  * Existing flashcard
+  
 * Other Classes
-  * [list any other classes you will need]
+  * User class
+  * Folder class
+  * Flashcard class
 
 #### Data models
-* [list all Parse data models your app will need]
+  * User
+  * Folder class
+  * Flashcard class
+  * Share
 
 [Back to top ^](#)
 
@@ -62,21 +71,27 @@ Users will use it anytime they need to study for a certain course whether for te
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Have a detailed visual of what the app will look like with all views and view controllers needed
+* Have gathered all resources needed (APIs,libraries,...)
+* Go through a paper prototype user testing
+* Have a written document of interactions between view controllers and classes
+* Have the UI set up 
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Link the UI to code
+* Have a working app with working basic features   
+* Go through user testing 
 
 #### Week 3
-* [goals for the week]
+* Implement additional features on storyboard and in code
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Work on design 
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Polish code and UI
 
 #### Week 6
 _submitting to the App Store_
