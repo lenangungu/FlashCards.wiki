@@ -64,14 +64,12 @@ Users will use it anytime they need to study for a certain course whether for te
   * Existing flashcard
   
 * Other Classes
-  * User class
   * Folder class (might not be a class)
   * Flashcard class
 
 #### Data models
-  * Folder class
-  * Flashcard class
-  * Share
+  * Folders class (contains array of folder)
+  * Flashcard class (contains a folder property) 
 
 [Back to top ^](#)
 
