@@ -35,7 +35,6 @@ Users will use it anytime they need to study for a certain course whether for te
 ### Technical
 
 #### Screens
-  * login
   * Folders 
   * Flashcard folder 
   * New flashcard 
@@ -59,7 +58,6 @@ Users will use it anytime they need to study for a certain course whether for te
 
 
 * View Controllers
-  * login
   * Folders VC
   * Flashcard folder VC
   * New flashcard VC
@@ -67,11 +65,10 @@ Users will use it anytime they need to study for a certain course whether for te
   
 * Other Classes
   * User class
-  * Folder class
+  * Folder class (might not be a class)
   * Flashcard class
 
 #### Data models
-  * User
   * Folder class
   * Flashcard class
   * Share
