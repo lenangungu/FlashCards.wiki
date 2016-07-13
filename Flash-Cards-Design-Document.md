@@ -35,7 +35,11 @@ Users will use it anytime they need to study for a certain course whether for te
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+  * login
+  * Folders 
+  * Flashcard folder 
+  * New flashcard 
+  * Existing flashcard
 
 #### External services
 * [list which APIs or external services will your app use?]
@@ -43,7 +47,17 @@ Users will use it anytime they need to study for a certain course whether for te
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Folders 
+  * Flashcard folder 
+  * New flashcard 
+  * Existing flashcard
+  * Updated Folders view 
+  * Updated flashcard folder view 
+  * Recording question/answer view
+  * Saving audio alert 
+  * Sharing view (folders and cards) 
+
+
 * View Controllers
   * login
   * Folders VC
