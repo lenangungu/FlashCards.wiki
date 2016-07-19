@@ -91,9 +91,10 @@ _finishing a usable build_
 * Link the UI to code
 * Have a working app with working basic features   
 * Go through user testing 
+* Implement additional features on storyboard and in code
 
 #### Week 3
-* Implement additional features on storyboard and in code
+*Implement error handling 
 
 #### Week 4
 * Work on design 
